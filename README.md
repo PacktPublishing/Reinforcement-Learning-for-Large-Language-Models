@@ -125,6 +125,15 @@ All notebooks target the **free Colab T4 GPU** (Runtime → Change runtime type 
 
 ---
 
+<!--
+## Errata
+-->
+<!--
+* Page 93 (Chapter 6, the Table under "The sigmoid maps score differences to preference probabilities"): **$\approx$** _should be_ **≈**
+**$\approx$0 to 5% (B much better)** _should be_ **≈0 to 5% (B much better)**
+**95 to $\approx$100% (A much better)** _should be_ **95 to ≈100% (A much better)**
+-->
+Style
 ## License
 
 Code: **Apache 2.0** (see [`LICENSE`](LICENSE)).
